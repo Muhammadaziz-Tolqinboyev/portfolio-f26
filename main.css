@@ -58,3 +58,20 @@ a {
   color: orange;
   text-decoration-line: none;
 }
+
+.hero {
+  background-color: #111;
+}
+
+.hero-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 88vh;
+}
+
+.hero-title {
+  margin-block: 0;
+  font-size: 80px;
+  color: #fff;
+}
