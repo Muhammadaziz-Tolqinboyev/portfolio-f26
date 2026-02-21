@@ -65,6 +65,7 @@ a {
 
 .hero-wrapper {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   height: 88vh;
@@ -73,5 +74,11 @@ a {
 .hero-title {
   margin-block: 0;
   font-size: 80px;
+  color: #fff;
+}
+
+.hero-desc {
+  margin-block: 0;
+  font-size: 20px;
   color: #fff;
 }
